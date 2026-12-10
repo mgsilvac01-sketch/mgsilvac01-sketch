@@ -53,7 +53,7 @@ Projetos que desenvolvi ou estou desenvolvendo para praticar e aprimorar minhas 
 
 - **[Sistema de Controle de Estoque (C)](https://github.com/mgsilvac01-sketch/Sistema-de-Controle-de-Estoque)** — Sistema de gerenciamento de produtos, controle de estoque, registro de vendas, reposições e geração de relatórios.
 - **Simulador de fenômenos físicos:** projeto voltado à aplicação de conceitos de programação em simulações.
-- **Ferramentas para eletricistas:** utilitários para auxiliar em cálculos e tarefas da área.
+- **[Ferramentas para eletricistas(C#)](https://github.com/mgsilvac01-sketch/Sistema-de-Monitoramento-de-Tensao-CSharp)** utilitários para auxiliar em cálculos e tarefas da área.
 - **Calculadora de média escolar:** programa para calcular médias e praticar operações, condições e entrada de dados.
 
 *Os links dos repositórios serão adicionados conforme os projetos forem publicados.*
