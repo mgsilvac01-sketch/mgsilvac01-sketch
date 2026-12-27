@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="Imagem do perfil" alt="Caça" width="100%">
+  <img src="Caça Stealth em Ascensão Dramática.png" alt="Caça" width="100%">
 </p>
 
 <h1 align="center">Olá! Seja bem-vindo(a) ao meu GitHub 👋</h1>
