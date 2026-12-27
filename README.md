@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="banner-aeronautica.png" alt="Banner de aviação militar brasileira" width="100%">
+  <img src="Imagem do perfil" alt="Caça" width="100%">
 </p>
 
 <h1 align="center">Olá! Seja bem-vindo(a) ao meu GitHub 👋</h1>
